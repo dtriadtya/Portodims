@@ -93,8 +93,8 @@ const SKILLS: Skill[] = [
 
 const SERVICES: Service[] = [
   { icon: <Code2 className="w-6 h-6" />, title: "Web App Development", desc: "Frontend & backend for SPA/SSR, optimized for performance and UX." },
-  { icon: <Smartphone className="w-6 h-6" />, title: "API & Integrations", desc: "Designing REST/GraphQL APIs, third‑party integrations, auth & billing." },
-  { icon: <Globe className="w-6 h-6" />, title: "Cloud & DevOps", desc: "Dockerized apps, CI/CD pipelines, monitoring, and infra as code." },
+  { icon: <Smartphone className="w-6 h-6" />, title: "Mobile Development", desc: "Crafting performant and intuitive mobile experiences for Android & iOS using modern frameworks like Flutter." },
+  { icon: <Globe className="w-6 h-6" />, title: "API & Integrations", desc: "Designing REST/GraphQL APIs, third‑party integrations, auth & billing.." },
 ];
 
 const PROJECTS: Project[] = [
@@ -109,7 +109,7 @@ const EXPERIENCE: Experience[] = [
 ];
 
 const EDUCATION: Education[] = [
-  { school: "Institut Teknologi Bandung", degree: "B.Sc. – Informatics", year: "2019" },
+  { school: "Universitas Pamulang", degree: "B.Sc. – Informatics", year: "2024" },
 ];
 
 const BLOG: BlogPost[] = [
